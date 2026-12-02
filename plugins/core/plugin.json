@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "focused-core",
+  "version": "0.1.0",
+  "description": "Focused changes, logical reviews, and contract tracing."
+}

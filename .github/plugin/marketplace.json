@@ -1,0 +1,17 @@
+{
+  "name": "personal-agent-customizations",
+  "owner": {
+    "name": "Personal Customizations"
+  },
+  "metadata": {
+    "description": "Optional workflow bundles for focused engineering.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    { "name": "focused-core", "source": "./plugins/core", "version": "0.1.0", "description": "Focused changes, logical reviews, and contract tracing." },
+    { "name": "business-testing", "source": "./plugins/testing", "version": "0.1.0", "description": "Business-logic-only test writing." },
+    { "name": "pragmatic-dotnet", "source": "./plugins/dotnet", "version": "0.1.0", "description": "C# conventions and safe .NET changes." },
+    { "name": "deliberate-frontend", "source": "./plugins/frontend", "version": "0.1.0", "description": "Visual design, Svelte engineering, and interface review." },
+    { "name": "safe-operations", "source": "./plugins/operations", "version": "0.1.0", "description": "Infrastructure flow review and hosting handoffs without implicit deployment." }
+  ]
+}

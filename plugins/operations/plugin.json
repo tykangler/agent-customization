@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "safe-operations",
+  "version": "0.1.0",
+  "description": "Infrastructure flow review and hosting handoffs without implicit deployment."
+}
