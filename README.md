@@ -12,6 +12,16 @@ A curated personal catalog of reusable skills, custom agents, and instruction ru
 | `deliberate-frontend` | `frontend-design`, `svelte-frontend` | `interface-reviewer` | Frontend defaults |
 | `safe-operations` | `infrastructure-flow-review`, `hosting-handoff` | None | Infrastructure and hosting boundaries |
 
+The .NET bundle requires strongly typed JSON deserialization with `System.Text.Json.JsonSerializer`, thin typed clients over `HttpClient` for documented APIs, and explicit model properties and database fields rather than property bags. Never create `partial` classes; surface conflicting generator requirements before proceeding. Do not default classes to `sealed`.
+
+The reusable [.NET EditorConfig](plugins/dotnet/.editorconfig) specifies spaces rather than tabs,
+four-space indentation, a 100-character line limit, and mandatory C# control-flow braces even for
+single-statement bodies. Copy it to a target project's root as `.editorconfig`, or merge its settings
+into an existing file; installing the plugin does not apply EditorConfig settings to target projects.
+The brace rule uses the C# `IDE0011` analyzer at error severity; build enforcement requires code-style
+analysis to be enabled in the target project. `max_line_length` is an editor/formatter hint where
+supported, not a built-in C# compiler line-length check.
+
 Suggested combinations:
 
 - C# backend: core + testing + dotnet.
